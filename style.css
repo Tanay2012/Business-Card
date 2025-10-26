@@ -1,0 +1,99 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.img-srg {
+    height: auto;
+    width: 300px;
+    border-radius: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 5px 5px 10px 2px #ff6d00
+}
+
+.button1 {
+    font-weight: bold;
+    margin: 0px 8px 0px 8px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #cfd9de;
+    color: #0f1419;
+    background-color: white;
+    display: inline;
+
+}
+
+.button2 {
+    font-weight: bold;
+    margin: 0px 8px 0px 8px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #cfd9de;
+    color: #0f1419;
+    background-color: white;
+    display: inline;
+
+}
+
+.button1:hover {
+    box-shadow: 5px 5px 10px 2px black;
+}
+
+.button2:hover {
+    box-shadow: 5px 5px 10px 2px black;
+}
+
+
+.main-intro {
+    text-align: center;
+}
+
+.list {
+    text-align: center;
+}
+
+.myul {
+    display: inline-block;
+    text-align: left;
+}
+
+.contact {
+    text-align: center;
+}
+
+.btn-wraper {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px 10px 0px;
+}
+
+input {
+    width: 180px;
+    font-weight: bold;
+    line-height: 22px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    display: block;
+    margin: 0px auto 0px auto;
+}
+
+input:hover {
+    box-shadow: 5px 5px 10px 2px black;
+}
+
+.card {
+    background-color: #ff9e00;
+    border-radius: 20px;
+    width: 400px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px 5px #ff7900;
+}
